@@ -15,8 +15,9 @@ hero.
 
 ## Deployment
 
-Push to `main` — GitHub Actions deploys via rsync to SiteGround automatically. Deploy
-after every change, don't batch. `deploy.sh` exists but is not used for this project.
+Push to `main` — GitHub Actions deploys via rsync to SiteGround automatically, so a push is
+a deploy: commit freely, but confirm with JD before pushing (the root `CLAUDE.md` deploy
+rule). `deploy.sh` exists but is not used for this project.
 
 ```bash
 git add <changed-files>
